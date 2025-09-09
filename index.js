@@ -96,3 +96,4 @@ document.addEventListener('DOMContentLoaded', () => {
     // Load tasks when the popup is opened
     loadTasks();
 });
+//just added 
